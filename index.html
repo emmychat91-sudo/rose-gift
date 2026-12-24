@@ -13,11 +13,14 @@
       overflow: hidden;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
-    canvas {
-      width: 100vw; height: 100vh;
-      max-width: 540px; max-height: 960px;
-      display: block;
-    }
+          canvas {
+        width: min(100vw, 460px);
+        aspect-ratio: 9 / 16;
+        height: auto;
+        max-height: 85vh;
+        display: block;
+          }
+    
   </style>
 </head>
 <body>
